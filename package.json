@@ -22,6 +22,10 @@
     "type": "git",
     "url": "git+https://github.com/DeviceFarmer/adbkit-monkey.git"
   },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/koral--"
+  },
   "scripts": {
     "compile": "tsc -p .",
     "format": "prettier --write . && eslint . --fix",
@@ -52,7 +56,6 @@
     "/index.js",
     "/index.d.ts",
     "/CHANGELOG.md",
-    "/SECURITY.md",
     "/NOTICE"
   ],
   "overrides": {

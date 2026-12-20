@@ -1,5 +1,7 @@
 # adbkit-monkey
 
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/koral--?style=flat&label=Sponsor)](https://github.com/sponsors/koral--)
+
 **adbkit-monkey** provides a [Node.js][nodejs] interface for working with the Android [`monkey` tool][monkey-site]. Albeit undocumented, they monkey program can be started in TCP mode with the `--port` argument. In this mode, it accepts a [range of commands][monkey-proto] that can be used to interact with the UI in a non-random manner. This mode is also used internally by the [`monkeyrunner` tool][monkeyrunner-site], although the documentation claims no relation to the monkey tool.
 
 ## Getting started
@@ -452,6 +454,10 @@ Sends all buffered commands.
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Support
+
+adbkit-monkey is maintained in my spare time. If you find it useful and want to support ongoing maintenance, you can do so via [GitHub Sponsors](https://github.com/sponsors/koral--).
 
 ## License
 
